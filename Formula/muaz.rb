@@ -1,25 +1,25 @@
 class Muaz < Formula
   desc "AI agent CLI with embedded API and UI"
   homepage "https://github.com/shigar-dev/releases-muaz"
-  version "0.6.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.6.0/muaz-aarch64-apple-darwin.tar.xz"
-      sha256 "b08ce66b07f13e3ab229c3641abddf342b64b3adf5dbd2f67190ce0b77eec8b6"
+      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.7.0/muaz-aarch64-apple-darwin.tar.xz"
+      sha256 "8c3dfd7baac633ed52adc81508a27818dfd936edbff118b13851ce4612e0d226"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.6.0/muaz-x86_64-apple-darwin.tar.xz"
-      sha256 "440948cb3ac7df56bee60e5e7ed95844c03ce2acd47a3e5940d2a30421ead367"
+      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.7.0/muaz-x86_64-apple-darwin.tar.xz"
+      sha256 "a38e9291585094dd7834d0b106473f37306be3ce90e57428ba71759dbd518d2f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.6.0/muaz-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "300efa4958f457eccc96f4e8c23d3dcb005c2e1b22ba276c973333b23251af67"
+      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.7.0/muaz-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "abf48c1ff51cbf734635029c5750e6bf4c808ea6e2262ced0171d8b93240c9b0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.6.0/muaz-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a1bf28cb31e567084c30f9a3f467e176da2d7b1270a88bb95aa45178e36faccf"
+      url "https://github.com/shigar-dev/releases-muaz/releases/download/v0.7.0/muaz-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d247e1a223a5b211076173c76a8fd246915862374b7bfd30535135a6927f196f"
     end
   end
 
